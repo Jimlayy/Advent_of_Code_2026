@@ -22,8 +22,7 @@ def find_squaresbelow_with_rotated(forest, start_x, start_y):
                     if forest[x_and_left_tree + offset][y_and_down_tree - offset] == '#' and x_and_left_tree - start_x == y_and_down_tree - start_y:
                         count += 1
                 except IndexError:
-                    print('Index out of bounds')
-    print(count)
+                    continue
     return count
 
 with open('github/Advent_of_Code_2026/day3/day3.txt', 'r') as f:
@@ -35,13 +34,11 @@ with open('github/Advent_of_Code_2026/day3/day3.txt', 'r') as f:
                 continue
             row += char
         forest.append(row)
-    print(forest)
 
     square_count = 0
     for x in range(len(forest)):
         for y in range(len(forest[x])):
             if forest[x][y] == '#':
-                print(x, y)
                 square_count += find_squaresbelow_with_rotated(forest, x, y)
     print(square_count)
 
