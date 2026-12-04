@@ -30,7 +30,9 @@ public class day4_2 {
     private static boolean instructionIsValid(String instruction, String line) {
         for (int i = 0; i < instruction.length(); i++) {
             for (int j = 0; j < line.length(); j++) {
-                if (!(line.charAt(j) == instruction.charAt((j + i) % instruction.length()) || line.charAt(j) == '?' || instruction.charAt((j + i) % instruction.length()) == '?')) {
+                if (!(line.charAt(j) == instruction.charAt((j + i) % instruction.length()) 
+                    || line.charAt(j) == '?' 
+                    || instruction.charAt((j + i) % instruction.length()) == '?')) {
                     break;
                 }
                 if (j == line.length() - 1){
