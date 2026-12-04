@@ -14,7 +14,7 @@ public class Input {
         try (Scanner myReader = new Scanner(inputFile)) {
             while (myReader.hasNextLine()) {
                 String line = myReader.nextLine();
-                text.concat(line);
+                text = text.concat(line);
                 lines.add(line);
             }
         } catch (FileNotFoundException e) {
