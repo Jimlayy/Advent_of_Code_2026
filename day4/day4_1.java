@@ -1,5 +1,3 @@
-import java.util.Set;
-
 public class day4_1 {
     public static void main(String[] args) {
         Input barcodes = new Input("github/Advent_of_Code_2026/day4/day4.txt");
